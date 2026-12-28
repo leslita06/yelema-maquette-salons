@@ -1,2 +1,0 @@
-# yelema-maquette-salons
-Maquette
